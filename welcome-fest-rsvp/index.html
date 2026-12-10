@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome Fest RSVP &#8211; Space GO!</title>
+<link rel="icon" href="../assets/img/Icon-small.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip-link sr-only" href="#main">Skip to content</a>
+
+<main id="main" class="entry entry-narrow">
+<h2 style="margin-top:1.11rem;margin-bottom:1.11rem">Welcome Fest RSVP</h2>
+<p>RSVP by <strong>September 23</strong>, to help us estimate attendance and prepare for our back to school celebration!</p>
+<!-- TODO: wire this form to the backend. data-collection names the destination; action="#" is a placeholder and nothing is sent anywhere yet. -->
+<form class="sg-form" data-collection="welcome-fest-rsvp" action="#" method="post">
+<div class="field"><label for="wel-parent-name">Parent/Guardian Name <span class="req">(required)</span></label><input type="text" id="wel-parent-name" name="parent_name" required></div>
+<div class="field"><label for="wel-parent-email">Parent/Guardian Email <span class="req">(required)</span></label><input type="email" id="wel-parent-email" name="parent_email" autocomplete="email" required></div>
+<div class="field"><label for="wel-heard-about-event">How did you hear about this event?</label><select id="wel-heard-about-event" name="heard_about_event"><option value="">Select one option</option><option>School Newsletter</option><option>Flyer or note in the agenda</option><option>Social Media</option><option>Email</option><option>Friend</option></select></div>
+<fieldset class="field group"><legend>Would you like to participate in the school supplies donation? <span class="req">(required)</span></legend><label class="opt"><input type="radio" name="supplies_donation" value="Yes" required> <span>Yes</span></label><label class="opt"><input type="radio" name="supplies_donation" value="No" required> <span>No</span></label><label class="opt"><input type="radio" name="supplies_donation" value="Not sure yet" required> <span>Not sure yet</span></label></fieldset>
+<fieldset class="field group"><legend>If you answered yes to the question above, what would you like to donate? (Check all that apply)</legend><label class="opt"><input type="checkbox" name="donation_items[]" value="Used/new backpack(s) in clean and good condition"> <span>Used/new backpack(s) in clean and good condition</span></label><label class="opt"><input type="checkbox" name="donation_items[]" value="Used/new reusable water bottle(s) in clean and good condition"> <span>Used/new reusable water bottle(s) in clean and good condition</span></label><label class="opt"><input type="checkbox" name="donation_items[]" value="Crayons, pencils or markers"> <span>Crayons, pencils or markers</span></label><label class="opt"><input type="checkbox" name="donation_items[]" value="Art and craft materials"> <span>Art and craft materials</span></label><label class="opt"><input type="checkbox" name="donation_items[]" value="Box of tissues"> <span>Box of tissues</span></label><label class="opt"><input type="checkbox" name="donation_items[]" value="Other/ I haven’t decided yet"> <span>Other/ I haven’t decided yet</span></label></fieldset>
+<fieldset class="field group"><legend>Would you be interested in a professional family photo session for $15? <span class="req">(required)</span></legend><label class="opt"><input type="radio" name="photo_session" value="Yes, I&#x27;m interested" required> <span>Yes, I&#x27;m interested</span></label><label class="opt"><input type="radio" name="photo_session" value="No, thank you" required> <span>No, thank you</span></label></fieldset>
+<fieldset class="field group"><legend>Parent/Guardian Acknowledgement and Consent <span class="req">(required)</span></legend><label class="opt"><input type="checkbox" name="consent[]" value="By submitting this RSVP, I understand that I am responsible for supervising my child(ren) throughout the event."> <span>By submitting this RSVP, I understand that I am responsible for supervising my child(ren) throughout the event.</span></label><label class="opt"><input type="checkbox" name="consent[]" value="I give permission for my child(ren) to be photographed or recorded during the event for school communications and promotional materials."> <span>I give permission for my child(ren) to be photographed or recorded during the event for school communications and promotional materials.</span></label><label class="opt"><input type="checkbox" name="consent[]" value="I’d like to receive updates about similar community events, programs or local news."> <span>I’d like to receive updates about similar community events, programs or local news.</span></label></fieldset>
+<div class="field"><button type="submit" class="btn btn-tertiary">Submit form</button></div>
+</form>
+</main>
+
+</body>
+</html>
