@@ -229,14 +229,8 @@ Draft for review. Not published anywhere.
 - Images in page body (excluding header logo): 0
 - Note: DRAFT, marked in HTML comments and noindex. Added to the main nav (every page that has the header; event-feedback and welcome-fest-rsvp have no header on live).
 - Note: Venue still to be confirmed.
-- Form `data-collection="robotics-signup"`:
-    - `parent_name` (text, required): Parent name
-    - `email` (email, required): Email
-    - `phone` (tel, required): Phone
-    - `child_first_name` (text, required): Child first name
-    - `child_age` (number, required): Child age (8 to 12)
-    - `notes` (textarea): Notes (allergies, needs or questions)
-    - submit button: "Sign up"
+- Sign-up is a hosted form (separate app) linked from two "Sign up" buttons that open in a new tab. The static site itself collects nothing.
+- Note: Schedule is Wednesday evenings, January to February, dates being confirmed with the City. A free 1 hour try-it session on Saturday December 19 at the Churchill Park clubhouse is marked proposed.
 
 ## Did not copy cleanly / differences
 
