@@ -412,3 +412,6 @@ figure { margin: 0; }
   .site-nav a { display: inline-block; padding: 6px 0; }
   .footer-subscribe .subscribe { flex-direction: column; }
 }
+.poster { max-width: 520px; }
+.poster img { display: block; width: 100%; height: auto; border: 2px solid var(--c-primary); }
+.site-footer .btn-gold, .site-footer .btn-gold:hover { color: var(--c-foreground); }
