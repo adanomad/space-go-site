@@ -415,3 +415,13 @@ figure { margin: 0; }
 .poster { max-width: 520px; }
 .poster img { display: block; width: 100%; height: auto; border: 2px solid var(--c-primary); }
 .site-footer .btn-gold, .site-footer .btn-gold:hover { color: var(--c-foreground); }
+/* Home robotics promo */
+.robotics-promo { margin: 48px auto 8px; padding: 0 20px; }
+.promo-grid { display: grid; grid-template-columns: minmax(0, 38%) 1fr; gap: 40px; align-items: start; }
+.promo-poster img { display: block; width: 100%; height: auto; border: 2px solid var(--c-primary); }
+.promo-text > * + * { margin-top: 1rem; }
+.promo-tag { display: inline-block; background: var(--c-secondary); color: var(--c-foreground); padding: 4px 14px; border-radius: 20px; font-weight: 500; }
+.promo-text h2 { color: var(--c-primary); }
+.promo-note { font-size: 0.95rem; }
+@media (max-width: 781px) { .promo-grid { grid-template-columns: 100%; gap: 24px; } .promo-poster { max-width: 420px; } }
+.promo-text .facts { list-style: none; padding-left: 0; } .promo-text .facts li { padding-left: 1em; } .promo-text .facts li + li { margin-top: 0.6em; }
