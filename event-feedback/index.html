@@ -13,7 +13,7 @@
 <main id="main" class="entry entry-narrow">
 <div class="columns v-center">
 <div class="column v-center" style="flex-basis:27%">
-<figure class="image"><img src="../assets/img/Logo-WEB.png" alt="" width="700" height="209" loading="lazy" style="object-fit:cover;object-position:50% 51%"></figure>
+<figure class="image"><img src="../assets/img/Logo-WEB.png" alt="Space GO! logo" width="700" height="209" loading="lazy" style="object-fit:cover;object-position:50% 51%"></figure>
 </div>
 </div>
 <!-- TODO: wire this form to the backend. data-collection names the destination; action="#" is a placeholder and nothing is sent anywhere yet. -->
@@ -30,6 +30,12 @@
 </form>
 </main>
 <footer class="site-footer">
+<div class="footer-subscribe">
+<p>Stay connected with SpaceGO! Subscribe to our monthly newsletter for updates on upcoming activities, community events, and free resources for newcomer families.</p>
+<!-- TODO: wire newsletter sign-up. action="#" is a placeholder. -->
+<form class="subscribe" data-collection="newsletter" action="#" method="post"><label class="sr-only" for="footer-subscribe-email">Email address</label><input type="email" id="footer-subscribe-email" name="email" placeholder="Type your email…" autocomplete="email" required><button type="submit" class="btn btn-gold">Subscribe</button></form>
+</div>
+<p class="footer-links"><a href="../faq/">Family FAQ</a> · <a href="../photo-consent/">Photo consent</a></p>
 <p>Hamilton, Ontario, Canada<br><a href="mailto:info@space-go.ca">info@space-go.ca</a></p>
 <ul class="social">
 <li class="social-facebook"><a href="https://www.facebook.com/spacego.ca"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C6.5 2 2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7C18.3 21.1 22 17 22 12c0-5.5-4.5-10-10-10z"/></svg><span class="sr-only">Facebook</span></a></li>

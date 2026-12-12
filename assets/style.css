@@ -386,3 +386,29 @@ figure { margin: 0; }
 .post-nav { border: 2px solid var(--c-primary); padding: 2rem 2.5rem; font-size: 1.25rem; }
 .post-nav a span { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem; }
 .entry .social li + li { margin-top: 0; }
+
+/* Phase 1 fixes (Sophie's website plan, 2026-12) */
+.btn.btn-pill { white-space: nowrap; }
+.title-band { background: transparent; border: 0; padding: 48px 1rem 8px; }
+.card .card-title a { text-decoration: none; }
+.card .card-title a:hover, .card .card-title a:focus { text-decoration: underline; }
+.next-steps { margin-top: 3rem; padding: 2.5rem 1rem; background: #fff; }
+.next-steps > * + * { margin-top: 1.25rem; }
+.footer-subscribe { max-width: 560px; }
+.footer-subscribe > * + * { margin-top: 0.75rem; }
+.footer-subscribe .subscribe { display: flex; gap: 0.5rem; justify-content: center; }
+.footer-subscribe input[type=email] { flex: 1 1 auto; min-width: 0; padding: 0.6em 0.8em; border: 0; font: inherit; }
+.footer-subscribe .btn { font-size: 1rem; }
+.footer-links { font-size: 0.95rem; }
+.faq .acc-item > summary { font-size: 1.25rem; font-weight: 500; color: var(--c-primary); }
+@media (max-width: 600px) {
+  .site-header { flex-wrap: wrap; gap: 0.75rem; padding: 12px 0; }
+  .site-header .logo { flex: 0 0 auto; margin-left: 12px; }
+  .site-header .logo img { width: 104px; }
+  .header-donate { margin: 0 12px 0 auto; }
+  .header-donate .btn-pill { padding: 0.45em 1.1em; }
+  .site-nav { flex: 1 1 100%; padding: 0 12px; }
+  .site-nav > ul { justify-content: flex-start; gap: 0.5rem 1.1em; }
+  .site-nav a { display: inline-block; padding: 6px 0; }
+  .footer-subscribe .subscribe { flex-direction: column; }
+}
